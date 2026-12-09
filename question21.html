@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>jQuery Fade In Fade Out</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f2f2f2;
+      padding-top: 80px;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #box {
+      width: 300px;
+      padding: 40px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>jQuery Fade In & Fade Out</h1>
+
+  <button id="fadeInBtn">Fade In</button>
+  <button id="fadeOutBtn">Fade Out</button>
+
+  <div id="box">
+    <h2>Hello!</h2>
+    <p>This box will fade in and fade out.</p>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script>
+
+    
+    $("#fadeInBtn").click(function () {
+      $("#box").fadeIn(1000);
+    });
+
+
+    
+    $("#fadeOutBtn").click(function () {
+      $("#box").fadeOut(1000);
+    });
+
+  </script>
+
+</body>
+
+</html>
